@@ -1,5 +1,5 @@
 Welcome to the cart315-w2021 wiki!
-This page will contain all my prototypes' wiki.
+This wiki will contain all my prototypes' documented process.
 
 # Prototype 1
 ## Build Status
