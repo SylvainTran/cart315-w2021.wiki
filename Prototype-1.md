@@ -3,6 +3,8 @@
 - (2): Goblin Nobles Laying Traps (Lure dumb animals or monsters into traps. Satisfactory competition to rule out who is the best at dying (commentary on Three Musketeers' death-laughing heroes by Alexandre Dumas, Ars Moriendi (the art of dying well), and the idea of "elitist suicidal glory" taken from its absurd, but meaningful facet). 
 - (3): California Zombie Lover (Go-Fetch-The-Stick game. Train a dumb monster to recognize an object, and use the monster's abilities to escape dangerous situations indirectly - Indirection)
 
+Design interest: Exploring I/O in the prototype. Inputs first.
+
 ## Design Diary
 _03-02-2021_
 
