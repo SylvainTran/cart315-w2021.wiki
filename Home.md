@@ -1,2 +1,17 @@
 Welcome to the cart315-w2021 wiki!
 This page will contain all my prototypes' wiki.
+
+# Prototype 1
+## Build Status
+- Prototype 1 : Ongoing
+
+
+## Change Log History
+- v0.1 - 
+
+## Timeline (Prototype 1)
+- Project started on February 03, 2021
+- Day 1
+- Day 2
+- Day 3
+
