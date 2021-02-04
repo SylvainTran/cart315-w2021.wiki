@@ -1,10 +1,7 @@
-## CORE:
-
-## STRETCH GOALS:
-## Major build versions
-- V1: 
-- V2:
-- V3:
+## Major build iterations
+- (1): Alice in Wonderland Error (Silhouette-Narrative-Physics Art)
+- (2): Goblin Nobles Laying Traps (Lure dumb animals or monsters into traps. Satisfactory competition to rule out who is the best at dying (commentary on Three Musketeers' death-laughing heroes by Alexandre Dumas, Ars Moriendi (the art of dying well), and the idea of "elitist suicidal glory" taken from its absurd, but meaningful facet). 
+- (3): California Zombie Lover (Go-Fetch-The-Stick game. Train a dumb monster to recognize an object, and use the monster's abilities to escape dangerous situations indirectly - Indirection)
 
 ## Design Diary
 _03-02-2021_
