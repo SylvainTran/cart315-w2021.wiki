@@ -25,6 +25,8 @@ At a high level, the experience so far is a sequence of scenes containing a silh
 Design questions to explore:
 (1) Does it feel satisfying to click on the sculptures? What is the experience like to watch it?
 (2) Does the game feel too sequential? Is there a lost character to transitioning between scenes at will with the continue button? Should scene change be intrinsic to gameplay feedback?
+(3) Are you drawn in/curious about the story after the final scene of this prototype?
+(4) Which was your favorite scene/mechanic?
 
 _04-02-2021_
 
