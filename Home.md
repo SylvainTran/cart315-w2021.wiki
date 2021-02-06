@@ -12,9 +12,13 @@ This wiki will contain all of my prototypes' documented process.
 ## Timeline (Prototype 1)
 - Project started on February 03, 2021
 - Day 1
+Start Alice In WonderLand Error.
 - Day 2
+Finished Alice In WonderLand Error.
 - Day 3
+Planning for Nobles Laying Traps.
 - Day 4
+Start Nobles Laying Traps.
 - Day 5
 - Day 6
 - Day 7
