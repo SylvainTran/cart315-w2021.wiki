@@ -40,5 +40,20 @@ I decided to start with experimenting with the most direct interface or window t
 (1) Concerning traps, what would be more interesting to the player: the experience of trapping a large, powerful foe (e.g., a bear) with only underhanded cleverness and tactics (traps), or the absurd and funny experience of being a "suicidal noble goblin" desiring to fight only in the most elite way (traps), often leading to undesirable physical circumstances (often to the point of imminent, glorious death, but somehow, SOMEHOW making it alive to prove injurious competitors (also nobles, or maybe common bastards) wrong)?
 (2) How much importance to actually give to traps in the gameplay loop? And how to segment the trapping phase? One way is that players spend 33% of the time planning and laying down traps (with a time constraint) around a map, and 33% they try to survive an ensuing oneslaught, and 33% they get rewarded/expand for doing the previous 66% right. Another question is: how to view trap initially? Should it be literally about the viciousness of traps, in a stealth game, or to reverse the idea of a hidden trap into open-air (an absurd and counterintuitive notion is to lay out traps in open air for foes to see plainly, but this still works in the end) to some contextual gameplay end?
 
+
+_05-02-2021_
+
+I didn't have time to touch the prototype today due to other courses.
+
+_06-02-2021-17:00_
+
+I finally had some time to work on Nobles Laying Traps. I wanted to start with a clean base, and recuperate what worked with 1a: fast, easy to tune design levers such as objects with colliders, etc. But first I imported a few assets that would be required for the 3Cs. At a high level, the focus of this sprint is to just have a character walk around and lay traps. At a low level, this means a character with inputs for the keyboard or gamepad to move on a surface and a mouse to control camera in 3D perspective. Later, I will learn the mathematics required to implement these myself, but for now, I just went with Unity's gifts since I'm running out of time in the planning. 
+A simple raycast from the camera to instantiate a game object on the ground (it has a tag) will allow the player to create traps. The traps are game objects that have a box collider on them (Is Trigger type). Upon collision with a monster game object, it will destroy itself, trigger an explosion FX, and play a sound effect, as well as shake the camera of the player in a radius of 10 units (decrease shake by distance). There is no clear objectives for this feature yet, other than blowing up monsters.
+The monsters themselves will be equipped with a Chase algorithm that will pursue and track the player's grandmother by default. The player's grandmother sits inside a house, trying to sleep or do various chores. The monsters will change targets and go after the player if close enough. They are only able to melee. The player's health is defined as a function of level * difficultyfactor + 100. 
+
+... At this point, it's hard to see how this won't become a game with very conventional gameplay.
+
+Another idea came to mind as I was working on this. Coming back to the original theme for this, I was wondering if making the player blowing himself up wouldn't be a cooler concept. Or what if your goal was to kidnap people, bind them, and put them somewhere dangerous instead of traps? With every day, the sheriff (you) would have to walk into town and pick an unfortunate chap and sacrifice them to the zombie hordes outside of town. This would appease the horde, but only for another day. You would have to find a way to clone people or grow your town and keep it like that for as long as possible...
+
 ## References
 ## UML
