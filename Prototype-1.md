@@ -55,5 +55,13 @@ The monsters themselves will be equipped with a Chase algorithm that will pursue
 
 Another idea came to mind as I was working on this. Coming back to the original theme for this, I was wondering if making the player blowing himself up wouldn't be a cooler concept. Or what if your goal was to kidnap people, bind them, and put them somewhere dangerous instead of traps? With every day, the sheriff (you) would have to walk into town and pick an unfortunate chap and sacrifice them to the zombie hordes outside of town. This would appease the horde, but only for another day. You would have to find a way to clone people or grow your town and keep it like that for as long as possible...
 
+I managed to finish this iteration successfully, where the player can lay claymore traps on the floor and explode monsters with it. With visual FX, sound effects, and force physics it really is satisfying to blow up things. But obviously, it feels like this on its own is not a concept yet (it isn't). I started plotting some rules in the main script. Will have to test those soon. I think adding a ridiculous amount of polish on things like experience gained and big damage numbers or some quirky gimmick can bring something, although it may feel conventional.
+
+For now, a design question to test is: how does it feel to blow monsters up?
+
+07-02-2021
+
+
+
 ## References
 ## UML
