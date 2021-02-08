@@ -18,7 +18,9 @@ Finished Alice In WonderLand Error.
 - Day 3
 Planning for Nobles Laying Traps.
 - Day 4
-Start Nobles Laying Traps.
+Start Nobles Laying Traps (NLT).
 - Day 5
+Finished first iteration of NLT.
 - Day 6
+Start iteration 2 of NLT.
 - Day 7
