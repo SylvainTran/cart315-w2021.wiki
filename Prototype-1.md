@@ -61,6 +61,13 @@ For now, a design question to test is: how does it feel to blow monsters up?
 
 07-02-2021
 
+Thought of the day: Maybe traps ARE a metaphor. Does the feeling of being trap inspire anything interesting at all right now?
+No. But... polar bears in narrow corridors. Oh shit factor is potent there. Will have to mull on it. Did not have time to work on the
+prototype due to another course.
+
+08-02-2021
+
+Today, I aim to finish the first variation of this idea.
 
 
 ## References
