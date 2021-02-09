@@ -107,5 +107,9 @@ Fluff:
 
 At the end of today, I managed to implement a lever mechanism that allows enemies to pass through an area that was previously blocked. It uses a bit masking method, setting area masks for the navmesh agent at runtime using areaMask = value. With this and a simple input handler on a collider-enabled object, one can trigger areas to open-close interactively. In conjunction with the traps ideas, and possibly character switching, this could be fun. I just feel that the whole sheriff idea has potential but it is beyond the scope that I set for this prototype, for sure. So, it would be best to focus on the element of the trap and finding that experience that I want with it: The feeling of being a badass trapper?
 
+_09-02-2021_
+
+I was playing around with probuilder and dragged in the standard assets water prefab. It looked like my level had been flooded and that the original room where the player started the game was like a half-sunken boat. The question came to mind, "Would you save your social media followers if your house was flooded and drifting to sea?" The player could drop explosive traps to prevent unwanted followers to come in and add weight to the sinking ship. The related metaphor to this extreme situation is about bridging distances (a floating house ship, on the sea) across different islands and inviting people in a very delicate balance. What meaningful impact does one have if one has direct control to others' survival? Not sure this constitutes an intervention of the dumbest order. But well, I don't know.
+
 ## References
 ## UML
