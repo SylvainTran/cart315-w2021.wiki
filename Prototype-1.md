@@ -124,7 +124,7 @@ What if you were _trapped_ inside a half-sunken, flooded house with your social 
 - Water level rises with the sinking rate. Player dead when 100% height rate.
 - ???
 
-Design question: Is buying more traps rewarding enough to keep on trying to manage the social media lever/accounts?
+Design question: Is buying more traps rewarding enough to keep on trying to manage the social media lever/accounts? Should I call these followers something else than followers?
 
 ## References
 ## UML
