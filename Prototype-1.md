@@ -92,5 +92,12 @@ Game plays in two phases:
 
 I noticed that the monsters chasing the players also look like they could be followers. What if you shepherded them to safety (the town in question) every day, like a nomadic tribe? The design question could be, do you feel responsible for your followers? Commentary on social media followers. "Who are your true friends?" experience. This idea led to a very different type of game where one watches a person amass followers and decide to do certain things for their approval or else. Putting a handheld camera that sways really drives that "reality show effect". In the end, it's a completely different game than the one with the set of rules listed, with its own direction completely. How am I supposed to choose?
 
+Variant ideas/Tuning levers:
+- Different traps, including peacemaking or follower-gathering ones?
+- Different enemy responses to traps (stagger, no stagger, fly, etc., chatty)
+
+Fluff:
+- Big Damage texts
+
 ## References
 ## UML
