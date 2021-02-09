@@ -88,7 +88,7 @@ Another set of rules:
 Game plays in two phases: 
 - In the first phase, walk around town as the sheriff, tag people you think are suspicious.
 
-I noticed that the monsters chasing the players also look like they could be followers. What if you shepherded them to safety (the town in question) every day, like a nomadic tribe? The design question could be, do you feel responsible for your followers? Commentary on social media followers.
+I noticed that the monsters chasing the players also look like they could be followers. What if you shepherded them to safety (the town in question) every day, like a nomadic tribe? The design question could be, do you feel responsible for your followers? Commentary on social media followers. "Who are your true friends?" experience.
 
 ## References
 ## UML
