@@ -118,5 +118,13 @@ There is a synthesis about my ideas that seem to form up from common threads: th
 _Reversal_
 
 What if you were _trapped_ inside a half-sunken, flooded house with your social media followers? Adding name tags above these follower capsules does have an effect. This brings me back to psychology college days with Alan Fiske's four fundamental social relationship theory, on which I wrote part of my honor's thesis on. A relational model of can be used in this game to investigate / bring out this amazing and yet strange phenomenon of walking around strangers and people we know. Ascribed in a dire, extreme situation like this game presents currently, it brings forth those ideas further. Task-oriented/service-oriented relationships that may be purely impersonal but necessary in society suddenly take on a different valence. Let's explore a bit further...
+
+- Synthesis: Traps have to be satisfying to watch explode. This is sufficient to motivate players to get in the game loop.
+- The game loop: Buy satisfying traps with Fame. Get fame by managing social media accounts. Manage these by pressing levers on and off to intake and outtake followers. But if too many followers get inside the house, the house sinks faster and may end the game (there are still traps left to buy).
+- Water level rises with the sinking rate. Player dead when 100% height rate.
+- ???
+
+Design question: Is buying more traps rewarding enough to keep on trying to manage the social media lever/accounts?
+
 ## References
 ## UML
