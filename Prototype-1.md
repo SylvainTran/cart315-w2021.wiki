@@ -70,5 +70,15 @@ prototype due to another course.
 Today, I aim to finish the first variation of this idea.
 Something simple and stupid: Have monsters have their own name above their heads and a little story "I have a family...". When you blow them up, they say something like, "I had a family!" and then die. Does that make the player think about the consequences of their actions?
 
+Two paths ahead: 
+- Player is a sheriff of authority. Walks into a little town where little npcs live. Each day he must pick someone new to sacrifice.
+- The player can then bring the sacrificed person to the offering spot, and watch as zombies zone in on the person. Then, can self-detonate.
+- This will guarantee a safe day to pass.
+- Otherwise if no sacrifices are chosen, must survive with conventional traps. Six corridors into town. Six ways to lead the town into destruction. 
+
+- Your job is to place traps. The currency are traps. You grow traps on a farm.
+
+I guess those could merge together.
+
 ## References
 ## UML
