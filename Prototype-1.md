@@ -61,13 +61,13 @@ I managed to finish this iteration successfully, where the player can lay claymo
 
 For now, a design question to test is: how does it feel to blow monsters up?
 
-07-02-2021
+_07-02-2021_
 
 Thought of the day: Maybe traps ARE a metaphor. Does the feeling of being trap inspire anything interesting at all right now?
 No. But... polar bears in narrow corridors. Oh shit factor is potent there. Will have to mull on it. Did not have time to work on the
 prototype due to another course.
 
-08-02-2021
+_08-02-2021_
 
 Today, I aim to finish the first variation of this idea.
 Something simple and stupid: Have monsters have their own name above their heads and a little story "I have a family...". When you blow them up, they say something like, "I had a family!" and then die. Does that make the player think about the consequences of their actions?
@@ -104,6 +104,8 @@ Variant ideas/Tuning levers:
 - Day 1-7 events?
 Fluff:
 - Big Damage texts
+
+At the end of today, I managed to implement a lever mechanism that allows enemies to pass through an area that was previously blocked. It uses a bit masking method, setting area masks for the navmesh agent at runtime using areaMask = value. With this and a simple input handler on a collider-enabled object, one can trigger areas to open-close interactively. In conjunction with the traps ideas, and possibly character switching, this could be fun. I just feel that the whole sheriff idea has potential but it is beyond the scope that I set for this prototype, for sure. So, it would be best to focus on the element of the trap and finding that experience that I want with it: The feeling of being a badass trapper?
 
 ## References
 ## UML
