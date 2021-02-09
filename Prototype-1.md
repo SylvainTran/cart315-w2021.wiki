@@ -68,7 +68,7 @@ prototype due to another course.
 08-02-2021
 
 Today, I aim to finish the first variation of this idea.
-
+Something simple and stupid: Have monsters have their own name above their heads and a little story "I have a family...". When you blow them up, they say something like, "I had a family!" and then die. Does that make the player think about the consequences of their actions?
 
 ## References
 ## UML
