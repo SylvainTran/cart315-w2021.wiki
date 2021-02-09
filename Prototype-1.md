@@ -80,5 +80,14 @@ Two paths ahead:
 
 I guess those could merge together.
 
+Another set of rules:
+- In the town you serve as a sheriff, there are impostors, innocents and helpers. Sacrificing the right villager will reward you / boost you in some way / increase chances of survival. Sacrificing the wrong person is no good.
+- How does this tie up with the idea of noble goblins?
+- This is how the Goblin Society has always worked, and nobody knows where the horde came from so it's the only life they have accepted.
+- Can investigate the source of the horde if able to play successfully. Also if find the impostors, can help investigate the source.
+Game plays in two phases: 
+- In the first phase, walk around town as the sheriff, tag people you think are suspicious.
+
+
 ## References
 ## UML
