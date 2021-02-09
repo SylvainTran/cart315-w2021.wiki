@@ -3,7 +3,9 @@
 - (2): Goblin Nobles Laying Traps (Lure dumb animals or monsters into traps. Satisfactory competition to rule out who is the best at dying (commentary on Three Musketeers' death-laughing heroes by Alexandre Dumas, Ars Moriendi (the art of dying well), and the idea of "elitist suicidal glory" taken from its absurd, but meaningful facet). 
 - (3): California Zombie Lover (Go-Fetch-The-Stick game. Train a dumb monster to recognize an object, and use the monster's abilities to escape dangerous situations indirectly - Indirection)
 
-Design interests/focus: Exploring I/O in the prototype. Inputs first. Packaging "value in the theme/form of the product.". Naming the game more interestingly than it actually is. 80's games excitement and personalization. Indirection and flexibility in game mechanics.
+Design questions/interests/focus: How do physics-based game mechanics interact with narrative and/or story in 3D games in the experience of the player? 
+
+Interests: Exploring I/O in the prototype. Inputs first. Packaging "value in the theme/form of the product.". Naming the game more interestingly than it actually is. 80's games excitement and personalization. Indirection and flexibility in game mechanics.
 
 ## Design Diary
 _03-02-2021_
@@ -88,7 +90,7 @@ Another set of rules:
 Game plays in two phases: 
 - In the first phase, walk around town as the sheriff, tag people you think are suspicious.
 
-I noticed that the monsters chasing the players also look like they could be followers. What if you shepherded them to safety (the town in question) every day, like a nomadic tribe? The design question could be, do you feel responsible for your followers? Commentary on social media followers. "Who are your true friends?" experience.
+I noticed that the monsters chasing the players also look like they could be followers. What if you shepherded them to safety (the town in question) every day, like a nomadic tribe? The design question could be, do you feel responsible for your followers? Commentary on social media followers. "Who are your true friends?" experience. This idea led to a very different type of game where one watches a person amass followers and decide to do certain things for their approval or else. Putting a handheld camera that sways really drives that "reality show effect". In the end, it's a completely different game than the one with the set of rules listed, with its own direction completely. How am I supposed to choose?
 
 ## References
 ## UML
