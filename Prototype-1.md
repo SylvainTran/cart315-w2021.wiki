@@ -95,7 +95,11 @@ I noticed that the monsters chasing the players also look like they could be fol
 Variant ideas/Tuning levers:
 - Different traps, including peacemaking or follower-gathering ones?
 - Different enemy responses to traps (stagger, no stagger, fly, etc., chatty)
+- Different levers/door actions
+- Cooperative / player switching trap game? Unique traps per player?
+- Put the followers in safe places?
 
+- Day 1-7 events?
 Fluff:
 - Big Damage texts
 
