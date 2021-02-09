@@ -99,6 +99,8 @@ Variant ideas/Tuning levers:
 - Cooperative / player switching trap game? Unique traps per player?
 - Put the followers in safe places?
 
+- Pure zoning on the trap idea. "Noble Laying Traps Quest"
+
 - Day 1-7 events?
 Fluff:
 - Big Damage texts
