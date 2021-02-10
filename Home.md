@@ -3,7 +3,7 @@ This wiki will contain all of my prototypes' documented process.
 
 # Prototype 1
 ## Design Question to Test:
-- What is the experience of blowing things up with traps? Can traps become game-mechanics-based metaphors in the proper setting?
+- What is the experience of blowing things up with traps? Can traps become game-mechanics-based metaphors with the proper setting?
 ## Questions for playtesters:
 - Do you enjoy blowing things up with traps, and if so, do you feel like unlocking more interesting traps in the shop?
 - Do you understand what the game is trying to make you do at this point, and if so, do you feel like progressing to know more? 
