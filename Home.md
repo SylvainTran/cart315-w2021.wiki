@@ -12,6 +12,7 @@ This wiki will contain all of my prototypes' documented process.
 - Did you enjoy blowing AI-controlled characters with the claymore trap, and if so, do you feel like unlocking more interesting traps in the shop afterwards?
 - Do you understand what the game is trying to make you do at this point, and if so, do you feel like progressing to know more? 
 - Does the atmosphere of the game, and in particular, the non-playable characters following you around in the house, evoke anything in particular to you (did you catch some meaning to it or was it completely useless?)
+
 1a:
 - What did clicking on the sculpture evoke for you and which was your favorite scene? Did you feel the game was spreading thinly and did you think some of the scenes lacked interest?
 
