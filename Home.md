@@ -2,12 +2,18 @@ Welcome to the cart315-w2021 wiki!
 This wiki will contain all of my prototypes' documented process.
 
 # Prototype 1
+## Design Question to Test:
+- What is the experience of blowing things up with traps? Can traps become game-mechanics-based metaphors in the proper setting?
+## Questions for playtesters:
+- Do you enjoy blowing things up with traps, and if so, do you feel like unlocking more interesting traps in the shop?
+- Do you understand what the game is trying to make you do at this point, and if so, do you feel like progressing to know more? 
+
 ## Build Status
-- Prototype 1 : Ongoing
+- Prototype 1 : Finished
 
 
 ## Change Log History
-- v0.1 - 
+- v0.1 - Later
 
 ## Timeline (Prototype 1)
 - Project started on February 03, 2021
@@ -24,3 +30,4 @@ Finished first iteration of NLT.
 - Day 6
 Start iteration 2 of NLT.
 - Day 7
+Finished prototype mockup of NLT.
