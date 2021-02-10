@@ -3,13 +3,14 @@ This wiki will contain all of my prototypes' documented process.
 
 # Prototype 1
 ## Design Question to Test:
-- What is the experience of blowing things up with traps? Can traps become game-mechanics-based metaphors with the proper setting?
+- What is the experience of blowing things up with traps -- can one tell a narrative with it? Along the same line, can traps become game-mechanics-based metaphors with the proper setting?
+
 ## Questions for playtesters:
-- Do you enjoy blowing things up with traps, and if so, do you feel like unlocking more interesting traps in the shop?
+- Did you enjoy blowing AI-controlled characters with the claymore trap, and if so, do you feel like unlocking more interesting traps in the shop afterwards?
 - Do you understand what the game is trying to make you do at this point, and if so, do you feel like progressing to know more? 
 
-*Bonus for Alice In Wonderland Error: Are physically reactive sculpture silhouettes interesting to play with? What does it evoke to you, seriously?
-*Design question for AIWE: Can a meaningful character story be told with just minimalistic reactive sculptures?
+*Bonus for Alice In Wonderland Error: In what way could we use a sculpture silhouettes to evoke a particular feeling or story moment in an interesting way to play with? What does it evoke to the player to interact with a story in this way?
+- What did clicking on the sculpture evoke for you and which was your favorite scene? Did you feel the game was spreading thinly and did you think some of the scenes lacked interest?
 
 ## Build Status
 - Prototype 1 : Finished
