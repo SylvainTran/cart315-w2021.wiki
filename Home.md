@@ -39,3 +39,27 @@ Finished first iteration of NLT.
 Start iteration 2 of NLT.
 - Day 7
 Finished prototype mockup of NLT.
+
+
+# Prototype 2
+## Design Question to Test:
+Everything is about playfulness.
+
+## Questions for playtesters:
+
+## Build Status
+- Prototype 2: Started thinking
+
+## Change Log History
+- v0.1 - Later
+
+## Timeline (Prototype 1)
+- Project started on February 10th, 2021
+- Day 1
+- Day 2
+- Day 3
+- Day 4
+- Day 5
+- Day 6
+- Day 7
+
