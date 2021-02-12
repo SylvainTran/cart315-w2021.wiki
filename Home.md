@@ -56,7 +56,9 @@ Everything is about playfulness.
 ## Timeline (Prototype 1)
 - Project started on February 10th, 2021
 - Day 1
+Loosely started thinking about prototype 2.
 - Day 2
+Still not sure. Thinking of either a vending machine puzzle or a light builder animal caretaker simulation game. Or a better combat prototype.
 - Day 3
 - Day 4
 - Day 5
