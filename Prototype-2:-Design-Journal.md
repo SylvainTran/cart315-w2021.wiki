@@ -24,6 +24,7 @@ But what if one could tell a parable/fable? I have the image of an old wizard an
 
 If I took the idea of mapping boolean logic levers with narrative choices, this would cause a problem. First, narrative puzzles aren't probably as clear cut in terms of right and wrong. They're hard to write too. It wouldn't be clear to the player that there was a solution to a dilemma unless it was explicit or they could experiment with choices. I feel this is out of scope, so I'll back track.
 
+I'll have to try something tonight or over the weekend, as this is rapid iteration prototyping not only top-down planning! Bottom up and top down approaches, I need.
 
 
 
