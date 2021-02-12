@@ -26,5 +26,7 @@ If I took the idea of mapping boolean logic levers with narrative choices, this 
 
 I'll have to try something tonight or over the weekend, as this is rapid iteration prototyping not only top-down planning! Bottom up and top down approaches, I need.
 
+The idea of using projective stimuli from Alice in WonderLand Error was interesting. What if I could take something from there and expand? 
+
 
 
