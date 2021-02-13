@@ -43,7 +43,7 @@ Finished prototype mockup of NLT.
 
 # Prototype 2
 ## Design Question to Test:
-Do you feel engaged training the Drifters in the game? Do you care for their future?
+Do you feel engaged training the Drifters in the game? Do you care for their future? Does the training sim make sense to you and is it exciting to see Drifters progress?
 
 ## Questions for playtesters:
 
