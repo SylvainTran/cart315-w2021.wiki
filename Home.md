@@ -43,7 +43,7 @@ Finished prototype mockup of NLT.
 
 # Prototype 2
 ## Design Question to Test:
-Everything is about playfulness.
+Do you feel engaged training the Drifters in the game? Do you care for their future?
 
 ## Questions for playtesters:
 
