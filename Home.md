@@ -60,6 +60,8 @@ Loosely started thinking about prototype 2.
 - Day 2
 Still not sure. Thinking of either a vending machine puzzle or a light builder animal caretaker simulation game. Or a better combat prototype.
 - Day 3
+Decided approximately certainly this game will be a vocation training simulator. Added generic scripts from projects 1a, 1b and prefabs to speed up
+the workflow.
 - Day 4
 - Day 5
 - Day 6
