@@ -28,5 +28,6 @@ I'll have to try something tonight or over the weekend, as this is rapid iterati
 
 The idea of using projective stimuli from Alice in WonderLand Error was interesting. What if I could take something from there and expand? 
 
+_13_02_2021_
 
-
+After rehashing multiple ideas, I decided to start the first iteration from my terminal console version that I was toying with. So the game will be a vocation training sim. Basically a bunch of drifters end up in a vocational center and you're the person in charge of them there. The player is a wizard that is able to train their students in an entertaining way.
