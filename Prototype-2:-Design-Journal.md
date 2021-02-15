@@ -20,7 +20,7 @@ If my computer architecture/organization class means anything, I could take any 
 However, from my own experience playing those puzzles, it wasn't so interesting to walk around and activate levers by trial and error, which is the default (and often less costly) iterative problem-solving approach.
 
 On the other hand, yesterday night I started writing a terminal console prototype. It was loosely based on old console games. The player gets paid a salary for training their skills/spells as a wizard in a little town. They um... just train their skills indefinitely. 
-But what if one could tell a parable/fable? I have the image of an old wizard and a spoiled brat princess sitting on a rock. It's probably some loose association from the book "The Name of the Wind" by Patrick Rothfuss that I've read a long time ago. 
+But what if one could tell a parable/fable? I have the image of an old wizard and a spoiled brat princess. It's probably some loose association from the book "The Name of the Wind" by Patrick Rothfuss that I've read a long time ago. 
 
 If I took the idea of mapping boolean logic levers with narrative choices, this would cause a problem. First, narrative puzzles aren't probably as clear cut in terms of right and wrong. They're hard to write too. It wouldn't be clear to the player that there was a solution to a dilemma unless it was explicit or they could experiment with choices. I feel this is out of scope, so I'll back track.
 
@@ -30,4 +30,8 @@ The idea of using projective stimuli from Alice in WonderLand Error was interest
 
 _13_02_2021_
 
-After rehashing multiple ideas, I decided to start the first iteration from my terminal console version that I was toying with. So the game will be a vocation training sim. Basically a bunch of drifters end up in a vocational center and you're the person in charge of them there. The player is a wizard that is able to train their students in an entertaining way.
+After rehashing multiple ideas, I decided to start the first iteration from my terminal console version that I was toying with. So the game will be a vocation training/coach sim. Basically a bunch of drifters end up in a vocational center and you're the person in charge of them there. The player is a wizard that is able to train their students in an entertaining way.
+
+_14_02_2021_
+
+But what are the stakes of such a stupid game? It's like hamsters in a cage. It'd be funny to watch your trainees sit and take your training regimen and then walk off to some mission or arena and massacre each other (in a light way). Yes. That could work. It's just like sending them off... to their fate... The output/rewards? Watching them either survive or die. Whatever they become, there's a result that the player will know. Maybe they make children too, and we get the next generation. I'll try something tonight. 
