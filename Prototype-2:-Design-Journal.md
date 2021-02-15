@@ -1,7 +1,7 @@
 ## Major build iterations
 
 Design Interests: I/O. New Unity Input. Testing with a gamepad. Not sure yet. 
-A short Fable?
+A short Fable? A game with a clearer goal than 1a/1b.
 
 ## Design Diary
 _10-02-2021_
