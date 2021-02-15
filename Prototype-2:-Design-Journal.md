@@ -35,3 +35,7 @@ After rehashing multiple ideas, I decided to start the first iteration from my t
 _14_02_2021_
 
 But what are the stakes of such a stupid game? It's like hamsters in a cage. It'd be funny to watch your trainees sit and take your training regimen and then walk off to some mission or arena and massacre each other (in a light way). Yes. That could work. It's just like sending them off... to their fate... The output/rewards? Watching them either survive or die. Whatever they become, there's a result that the player will know. Maybe they make children too, and we get the next generation. I'll try something tonight. First of all, I should decide of the representation of the game that seems intuitive.
+
+_15-02-2021_
+
+Focus is on creating a management game core game loop with simple rules that make sense. Based on logic and stats for this one. FX and text logs? It's like a simulation.
