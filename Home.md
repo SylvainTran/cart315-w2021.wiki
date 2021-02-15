@@ -48,7 +48,7 @@ Do you feel engaged training the Drifters in the game? Do you care for their fut
 ## Questions for playtesters:
 
 ## Build Status
-- Prototype 2: Started thinking
+- Prototype 2: Building 1a
 
 ## Change Log History
 - v0.1 - Later
@@ -63,6 +63,7 @@ Still not sure. Thinking of either a vending machine puzzle or a light builder a
 Decided approximately certainly this game will be a vocation training simulator. Added generic scripts from projects 1a, 1b and prefabs to speed up
 the workflow.
 - Day 4
+Started tinkering something.
 - Day 5
 - Day 6
 - Day 7
