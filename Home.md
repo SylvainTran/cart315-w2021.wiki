@@ -65,6 +65,7 @@ the workflow.
 - Day 4
 Started tinkering something.
 - Day 5
+Project officially named, Momma Cub Club. Rough starting concept defined, started coding and looking into UI stuff.
 - Day 6
 - Day 7
 
