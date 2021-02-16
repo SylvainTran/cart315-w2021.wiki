@@ -39,3 +39,6 @@ But what are the stakes of such a stupid game? It's like hamsters in a cage. It'
 _15-02-2021_
 
 Focus is on creating a management game core game loop with simple rules that make sense. Based on logic and stats for this one. FX and text logs? It's like a simulation.
+
+I wrote some code for defining character sheets. Basically, I'm trying to test the hypothesis that a mini cub farm/raising enterprise could be stimulating to a player, using only UI interactions and some waypoint AI characters moving around as a displays. 
+Trying to see if a game that puts you in the role of a Momma Cub raising orphaned cubs could be interesting.
