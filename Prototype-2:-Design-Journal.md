@@ -3,6 +3,8 @@
 Design Interests: I/O. New Unity Input. Testing with a gamepad. Not sure yet. 
 A short Fable? A game with a clearer goal than 1a/1b.
 
+Programming Interests: Using a lot of inheritance, Reflection and Addressables.
+
 ## Design Diary
 _10-02-2021_
 
