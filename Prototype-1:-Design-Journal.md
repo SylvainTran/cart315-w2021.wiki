@@ -1,4 +1,4 @@
-# Reflection on 
+# Reflection on playtesting
 
 # Playtesting notes
 1b:
