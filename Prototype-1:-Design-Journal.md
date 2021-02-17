@@ -1,3 +1,18 @@
+# Reflection on 
+
+# Playtesting notes
+1b:
+I noted Charles' comments about the user experience and the general confusion. 
+My intention was to test the general mechanic, but I probably added too much "sandbox level design" which made
+the tester unsure of what the objective(s) were. But that was highly informative, in the end.
+I need to make sure instructions are crystal clear and there are no "lock-outs", i.e., cases where the player did not do
+something I had intended, and they can't test something out anymore in the next scene. Since I'm using scenes that do not allow
+the player to go back to the previous one, and that the subsequent scenes are dependent on them, this is a problem. Anyways, nearly every tester agreed that the trap mechanic was satisfying to put and explode NPCs with, which was the main hypothesis to test.
+
+1a:
+I'll just remove the continue button and make it so that the user's actions control the scene, and avoid the "idea scene" lockout by providing a reset mechanism. Charles thought the sculpture interaction was interesting, like the other user testers, so maybe there's something there as well. Okay, cool.
+
+
 ## Major build iterations
 - (1): Alice in Wonderland Error (Silhouette-Narrative-Physics Art)
 - (2): Goblin Nobles Laying Traps (Lure dumb animals or monsters into traps. Satisfactory competition to rule out who is the best at dying (commentary on Three Musketeers' death-laughing heroes by Alexandre Dumas, Ars Moriendi (the art of dying well), and the idea of "elitist suicidal glory" taken from its absurd, but meaningful facet). 
