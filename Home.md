@@ -76,7 +76,8 @@ Finished prototype mockup of NLT.
 
 # Prototype 2
 ## Design Question to Test:
-Do you feel engaged training the Drifters in the game? Do you care for their future? Does the training sim make sense to you and is it exciting to see Drifters progress?
+
+Do you feel engaged training the Cubs in the game? Do you care for their future? Does the training sim make sense to you and is it exciting to see Cubs progress?
 
 ## Questions for playtesters:
 
@@ -100,5 +101,6 @@ Started tinkering something.
 - Day 5
 Project officially named, Momma Cub Club. Rough starting concept defined, started coding and looking into UI stuff.
 - Day 6
+Was playtest day today. I'll try to wrap up the canvas/input fields database and creation scripts tonight or tomorrow. Got funnier things to test after all!
 - Day 7
 
