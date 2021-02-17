@@ -1,8 +1,23 @@
 # Reflection on playtesting
+
 _Uniformity of prototype intention and user experience_
 
 Charles comments on user experience and level design made me reflect about the importance of thinking about the user before myself.
 Certainly, my hypothesis to test was successfully checked by those prototypes (i.e., are the traps fun to explode, is the sculpture nice to interact with). However, I added details and level design that was unintended in bringing confusion, because I was thinking that the prototype would be incomplete without these details. But that backfired. So, next time, I'll just be sure that it's absolutely clear what I want to test and where I want the player to be led. Just make sure the signs and feedbacks are there, is an absolute minimum, and avoid adding partial mechanisms.
+
+_Design Momentum_
+
+I also got the opportunity to check my rapid prototyping capabilities. From these three first projects, it took me an average of 2-3 days to settle down on a concept at a very rough stage where I could start iterating code in the editor. It also depends on design "momentum"; for 1a, there was a bridged opportunity from exercise 3 that I could see and take. Then, I happened to nail the concept for the traps (1b) quickly enough to avoid being confused for the remainder of the week.
+
+There seems to be a stage in the prototyping phase where, in the grit and fire of the process, one feels like they can recognize the form or true shape of the game. It is then that everything seems to flow more easily and that one can feel the excitement "snowball". One must seize that snowballing opportunity and put down something immediately in the code or art before it is lost. The "attraction" from after that point in the project is immediately palpable: one generally starts to feel enthusiastic and to like the project a whole more if the snowballing momentum was seized and acted upon.
+
+_Lock outs and Laziness_
+
+Just make sure level design lock outs aren't there. Those are moments that "break" the game flow. I need to check out that laziness already!
+
+_Emotions and Idiosyncrasy_
+
+I genuinely think nobody got the innuendos that I deliberately put in the atmosphere / setting of the two games. It seems my own references are not as clear as I intended, or my art sucks. Or maybe playtesting is too fast to notice deep philosophical meaning. But anyways, I need to find a way to improve from here, in terms of communicating certain ideas through my games.
 
 # Playtesting notes
 1b:
