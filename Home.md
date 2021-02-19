@@ -17,7 +17,7 @@ This wiki will contain all of my prototypes' documented process.
 - What did clicking on the sculpture evoke for you and which was your favorite scene? Did you feel the game was spreading thinly and did you think some of the scenes lacked interest?
 
 # Reflection on playtesting
-##Uniformity of prototype intention and user experience
+## Uniformity of prototype intention and user experience
 
 Charles comments on user experience and level design made me reflect about the importance of thinking about the user before myself. Certainly, my hypothesis to test was successfully checked by those prototypes (i.e., are the traps fun to explode, is the sculpture nice to interact with). However, I added details and level design that was unintended in bringing confusion, because I was thinking that the prototype would be incomplete without these details. But that backfired. So, next time, I'll just be sure that it's absolutely clear what I want to test and where I want the player to be led. Just make sure the signs and feedbacks are there, is an absolute minimum, and avoid adding partial mechanisms.
 
