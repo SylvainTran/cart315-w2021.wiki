@@ -1,9 +1,7 @@
 ## Major build iterations
 
 Design Interests: I/O. New Unity Input. Testing with a gamepad. Not sure yet. 
-A short Fable? A game with a clearer goal than 1a/1b.
-
-Programming Interests: Using a lot of inheritance, Reflection and Addressables.
+A short Fable? A game with a clearer goal than 1a/1b. Training sim game with a deceptively light theme, e.g., NOT for kids, but seems like. Thought it would be funny.
 
 ## Design Diary
 _10-02-2021_
@@ -44,3 +42,15 @@ Focus is on creating a management game core game loop with simple rules that mak
 
 I wrote some code for defining character sheets. Basically, I'm trying to test the hypothesis that a mini cub farm/raising enterprise could be stimulating to a player, using only UI interactions and some waypoint AI characters moving around as a displays. 
 Trying to see if a game that puts you in the role of a Momma Cub raising orphaned cubs could be interesting.
+
+_16-02-2021_
+
+Planning for the game.
+
+_17-02-2021_
+
+Studied up some Unity features I would need. The UI is a pain. Was the playtest day though, didn't get much done.
+
+_18_02-2021_
+
+Had to sprint other courses.
