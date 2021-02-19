@@ -1,3 +1,25 @@
+# Prototype 2 was migrated on another repos that only contains it.
+
+## Design question to test
+
+This game is ABOUT RAISING CUBS, and one's influence over different generations.
+
+The design hypothesis : Do PEOPLE CARE ABOUT THE CUBS THEY RAISE AND TRAIN, AND IF SO, DOES THE MECHANICS ALLOW THEM TO EXPERIENCE THIS RELATIONSHIP SUCCESSFULLY?
+
+The prototype must test that question. For it then, the scope is as follows: 
+- Make the cubs prominent in the game. They are randomly generated (their stats and names).
+- The player must be able to alter their statistics over time. 
+- There must be a simple clock/calendar system to see the cubs progress and age.
+- The player must be able to send the CUBS to fight evil forces in some way, to see the rewards of their training effort
+- The player must be able to see the CUBS do something interesting in society after a certain period of time
+- There must be a feedback loop of punishment and rewards: the evil forces must be able to kill the cubs or alter them in some way.
+- The player must be able to compete with other towns with AI, to see the point of the game
+- There must be a winning condition: a fixed length campaign, for example, a race to have the highest amount of resources / cubs with impact
+- " " a lose condition: all cubs dead
+
+
+
+
 ## Major build iterations
 
 Design Interests: I/O. New Unity Input. Testing with a gamepad. Not sure yet. 
