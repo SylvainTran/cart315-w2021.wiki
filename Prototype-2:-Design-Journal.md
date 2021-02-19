@@ -4,7 +4,7 @@
 
 This game is ABOUT RAISING CUBS, and one's influence over different generations.
 
-The design hypothesis : Do PEOPLE CARE ABOUT THE CUBS THEY RAISE AND TRAIN, AND IF SO, DOES THE MECHANICS ALLOW THEM TO EXPERIENCE THIS RELATIONSHIP SUCCESSFULLY?
+The design hypothesis : Do PEOPLE CARE ABOUT THE CUBS THEY RAISE AND TRAIN, AND IF SO, DO THE MECHANICS ALLOW THEM TO EXPERIENCE THIS RELATIONSHIP SUCCESSFULLY?
 
 The prototype must test that question. For it then, the scope is as follows: 
 - Make the cubs prominent in the game. They are randomly generated (their stats and names).
