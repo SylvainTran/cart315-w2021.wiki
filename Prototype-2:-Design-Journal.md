@@ -76,3 +76,5 @@ Studied up some Unity features I would need. The UI is a pain. Was the playtest 
 _18_02-2021_
 
 Had to sprint other courses.
+
+To be continued in the new PROTOTYPE 2 repos.
