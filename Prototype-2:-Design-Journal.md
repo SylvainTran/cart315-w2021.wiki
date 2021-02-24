@@ -1,4 +1,4 @@
-# Prototype 2 was migrated on another repos that only contains it.
+# Prototype 2 was migrated on another repos that only contains it (and the updated journal).
 
 ## Design question to test
 
