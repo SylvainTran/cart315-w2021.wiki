@@ -103,4 +103,4 @@ Project officially named, Momma Cub Club. Rough starting concept defined, starte
 - Day 6
 Was playtest day today. I'll try to wrap up the canvas/input fields database and creation scripts tonight or tomorrow. Got funnier things to test after all!
 - Day 7
-
+Polish day.
